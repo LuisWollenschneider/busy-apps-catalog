@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/LuisWollenschneider/busybar-ladder.git
-    commit_sha: 1c9c7693dbab59abe12b23fee184d073e41d0b11  # 0.1.0
+    commit_sha: bef3295c40acf2efefe1abe46a3ce75df8c2b09e  # 0.1.1
 category: games
 short_description: "Elo ladder for any game two people play: pick both players, point the wheel at the winner, watch the ranking move."
 description: "@CATALOG.md"
